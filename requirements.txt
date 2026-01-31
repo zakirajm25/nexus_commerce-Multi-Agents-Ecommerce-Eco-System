@@ -1,0 +1,32 @@
+# Core AI/ML
+temporalio==1.5.1
+langgraph>=0.0.40
+crewai>=0.28.0
+langchain>=0.1.10,<0.2.0
+langchain-community>=0.0.20
+
+# LLM
+ollama==0.1.7
+
+# Databases
+clickhouse-connect==0.7.1
+qdrant-client==1.7.3
+duckdb==0.10.0
+
+# Web Framework
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+websockets==12.0
+
+# Utilities
+pydantic==2.6.1
+python-dotenv==1.0.0
+requests==2.31.0
+aiohttp==3.9.3
+
+# Data Processing
+pandas==2.2.0
+numpy==1.26.4
+
+# Optional: ML (simplified for prototype)
+scikit-learn==1.4.0
